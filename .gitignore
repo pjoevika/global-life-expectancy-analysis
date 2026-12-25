@@ -1,0 +1,15 @@
+# Original dataset is local-only until redistribution terms are confirmed.
+private-data/*
+!private-data/README.md
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+__pycache__/
+scripts/*_files/
+scripts/*.html
+scripts/*.pdf
+scripts/*.tex
+scripts/*.log
+.DS_Store
